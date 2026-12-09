@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WeatherNow - Get current weather updates for any city around the world.">
+    <title>WeatherNow | Live Weather Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">☀</span>
+            <span>WeatherNow</span>
+        </div>
+        <span class="header-tag">LIVE WEATHER UPDATES</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="eyebrow">WEATHER AT YOUR FINGERTIPS</p>
+            <h1>Check the weather<br><span>anywhere in the world.</span></h1>
+            <p class="subtitle">
+                Search for a city to discover its current weather conditions.
+            </p>
+
+            <form id="weatherForm" class="search-box">
+                <span class="search-icon">⌕</span>
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" id="searchBtn">
+                    Get Weather
+                </button>
+            </form>
+
+            <p class="search-hint">Try Lagos, London, New York or Tokyo.</p>
+        </section>
+
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+
+        <section id="weatherResult" class="weather-result hidden">
+
+            <div class="weather-card">
+                <div class="weather-top">
+                    <div>
+                        <p class="location-label">CURRENT LOCATION</p>
+                        <h2 id="cityName">Lagos</h2>
+                        <p id="countryName">Nigeria</p>
+                    </div>
+                    <span id="weatherIcon" class="weather-icon">☀️</span>
+                </div>
+
+                <div class="temperature-area">
+                    <h3><span id="temperature">--</span><sup>°C</sup></h3>
+                    <p id="description">Clear Sky</p>
+                    <p class="feels-like">
+                        Feels like <span id="feelsLike">--</span>°C
+                    </p>
+                </div>
+
+                <div class="weather-divider"></div>
+
+                <div class="weather-details">
+                    <div class="detail">
+                        <span class="detail-icon">💧</span>
+                        <div>
+                            <p>Humidity</p>
+                            <strong id="humidity">--%</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span class="detail-icon">💨</span>
+                        <div>
+                            <p>Wind Speed</p>
+                            <strong id="windSpeed">-- km/h</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span class="detail-icon">🌧️</span>
+                        <div>
+                            <p>Precipitation</p>
+                            <strong id="precipitation">-- mm</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="updated" id="updatedAt"></p>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="info-card">
+                <span>🌍</span>
+                <h3>Global Coverage</h3>
+                <p>Search weather conditions for cities around the world.</p>
+            </div>
+
+            <div class="info-card">
+                <span>⚡</span>
+                <h3>Fast Results</h3>
+                <p>Get weather information through live API requests.</p>
+            </div>
+
+            <div class="info-card">
+                <span>📱</span>
+                <h3>Responsive Design</h3>
+                <p>Enjoy a smooth experience on mobile and desktop.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 WeatherNow. Built with HTML, CSS, JavaScript & Express.</p>
+        <p>Weather data powered by Open-Meteo.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
